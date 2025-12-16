@@ -10,7 +10,7 @@ export const projects = [
       "Undo/redo using canvas state snapshots",
     ],
     github: "https://github.com/Whitedevil-cloud-ux/Real-time-collaborative-whiteboard",
-    demo: "",
+    demo: "https://whiteboard-frontend-phi.vercel.app",
   },
   {
     title: "AI-Powered Conversational System (RAG)",

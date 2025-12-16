@@ -9,7 +9,7 @@ export const projects = [
       "Cursor presence and active user tracking",
       "Undo/redo using canvas state snapshots",
     ],
-    github: "https://github.com/Whitedevil-cloud-ux/whiteboard",
+    github: "https://github.com/Whitedevil-cloud-ux/Real-time-collaborative-whiteboard",
     demo: "",
   },
   {
